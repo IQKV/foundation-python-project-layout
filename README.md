@@ -43,7 +43,7 @@ This template gives you a production-ready starting point:
 
 - Python 3.13+
 - uv (dependency management)
-- Node.js >= 22.13.0 & pnpm (git hooks)
+- Node.js >= 24 & pnpm (git hooks)
 - Docker & Docker Compose
 
 ## Quick Start

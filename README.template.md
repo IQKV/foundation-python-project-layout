@@ -1,4 +1,4 @@
-# Project Name 🚀
+# Project Name
 
 <!-- TEMPLATE: This README.template.md is a starter template. Copy parts into your real README.md and replace placeholders. -->
 
@@ -28,11 +28,11 @@
 
 </details>
 
-## :beginner: About
+## About
 
 Add a detailed introduction about the project here, everything you want the reader to know.
 
-## 📚 Documentation
+## Documentation
 
 - [API Documentation](docs/api/README.md)
 - [Architecture Overview](docs/architecture/README.md)
@@ -55,7 +55,7 @@ Add a detailed introduction about the project here, everything you want the read
 
 ---
 
-## 🧩 Boilerplate Architecture
+## Boilerplate Architecture
 
 - **Application**: FastAPI app factory (`create_app`) with an async lifespan; Uvicorn as the ASGI server
 - **Configuration**: `pydantic-settings` with an `APP_` env prefix and `.env` loading; nothing is hardcoded
