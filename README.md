@@ -1,4 +1,4 @@
-# Foundation Python Project Layout 🚀
+# Foundation Python Project Layout
 
 GitHub template for bootstrapping Python microservices on the iQ Key Value platform. Provides a standardized `src/` layout with a FastAPI app factory, `uv`-managed dependencies, typed multi-environment configuration, and all quality tooling pre-wired.
 
@@ -171,7 +171,7 @@ Please read our [Contributing Guidelines](.github/CONTRIBUTING.md) and [Code of 
 
 ---
 
-## 🧩 Boilerplate Architecture
+## Boilerplate Architecture
 
 - **Application**: FastAPI app factory (`create_app`) with an async lifespan; Uvicorn as the ASGI server
 - **Configuration**: `pydantic-settings` with an `APP_` env prefix and `.env` loading; nothing is hardcoded
