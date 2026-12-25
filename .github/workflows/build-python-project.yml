@@ -50,6 +50,6 @@ jobs:
         with:
           context: .
           push: false
-          tags: iqkv/foundation-python-project-layout:ci
+          tags: iqkv/standard-python-project-layout:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max

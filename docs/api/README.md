@@ -33,7 +33,7 @@ Smoke-test endpoint returning basic service identity.
 
 ```json
 {
-  "pong": "foundation-python-project-layout",
+  "pong": "standard-python-project-layout",
   "version": "0.1.0",
   "environment": "local"
 }

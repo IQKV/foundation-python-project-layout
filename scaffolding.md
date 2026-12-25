@@ -1,7 +1,7 @@
 # Scaffolding a New Service from This Template
 
 Every token that must be replaced when creating a new service from
-`foundation-python-project-layout`, and the files that reference it.
+`standard-python-project-layout`, and the files that reference it.
 
 ---
 
@@ -11,9 +11,9 @@ The example column uses a hypothetical **flight-alerts** service.
 
 | Token                              | Kind                      | Example replacement |
 | ---------------------------------- | ------------------------- | ------------------- |
-| `foundation-python-project-layout` | distribution / image name | `flight-alerts`     |
+| `standard-python-project-layout` | distribution / image name | `flight-alerts`     |
 | `foundation_python_project_layout` | import package name       | `flight_alerts`     |
-| `foundation-python-project-layout` | console script name       | `flight-alerts`     |
+| `standard-python-project-layout` | console script name       | `flight-alerts`     |
 
 ---
 
@@ -22,7 +22,7 @@ The example column uses a hypothetical **flight-alerts** service.
 ### 1. Copy and rename the repository
 
 ```bash
-cp -r foundation-python-project-layout flight-alerts
+cp -r standard-python-project-layout flight-alerts
 cd flight-alerts
 ```
 
@@ -38,7 +38,7 @@ Apply these **in order** — the import package name first, then the slug:
 
 ```
 foundation_python_project_layout  →  flight_alerts
-foundation-python-project-layout  →  flight-alerts
+standard-python-project-layout  →  flight-alerts
 ```
 
 Common places: `pyproject.toml`, `src/**/*.py`, `tests/**/*.py`, `Dockerfile`,
@@ -83,7 +83,7 @@ git rm scaffolding.md
 ## Checklist
 
 - [ ] Package directory renamed (`src/foundation_python_project_layout` → `src/flight_alerts`)
-- [ ] All `foundation_python_project_layout` / `foundation-python-project-layout` occurrences replaced
+- [ ] All `foundation_python_project_layout` / `standard-python-project-layout` occurrences replaced
 - [ ] `pyproject.toml` name, description, script, URLs, and wheel package updated
 - [ ] `Dockerfile`, `compose.yaml`, `.devcontainer` updated
 - [ ] `uv lock` regenerated

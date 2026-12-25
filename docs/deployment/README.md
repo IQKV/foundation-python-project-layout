@@ -10,12 +10,12 @@ The `Dockerfile` is a multi-stage build:
    runs as the non-root `appuser`.
 
 ```bash
-docker build -t iqkv/foundation-python-project-layout:latest .
+docker build -t iqkv/standard-python-project-layout:latest .
 
 docker run --rm -p 8080:8080 \
   -e APP_ENVIRONMENT=prd \
   -e APP_LOG_JSON=true \
-  iqkv/foundation-python-project-layout:latest
+  iqkv/standard-python-project-layout:latest
 ```
 
 ### Docker Compose

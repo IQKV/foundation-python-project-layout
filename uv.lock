@@ -243,7 +243,7 @@ wheels = [
 ]
 
 [[package]]
-name = "foundation-python-project-layout"
+name = "standard-python-project-layout"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

@@ -9,7 +9,7 @@ from foundation_python_project_layout.config import Settings
 
 def test_defaults() -> None:
     settings = Settings()
-    assert settings.name == "foundation-python-project-layout"
+    assert settings.name == "standard-python-project-layout"
     assert settings.environment == "local"
     assert settings.port == 8080
     assert settings.log_json is False

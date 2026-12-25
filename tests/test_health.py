@@ -23,7 +23,7 @@ def test_ping(client: TestClient) -> None:
     response = client.get("/api/v1/ping")
     assert response.status_code == 200
     assert response.json() == {
-        "pong": "foundation-python-project-layout",
+        "pong": "standard-python-project-layout",
         "version": __version__,
         "environment": "local",
     }

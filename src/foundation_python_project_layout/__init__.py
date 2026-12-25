@@ -1,4 +1,4 @@
-"""foundation-python-project-layout — Python microservice starter template."""
+"""standard-python-project-layout — Python microservice starter template."""
 
 from __future__ import annotations
 

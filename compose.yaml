@@ -1,12 +1,12 @@
-name: foundation-python-project-layout
+name: standard-python-project-layout
 
 services:
   app:
     build:
       context: .
       target: runtime
-    image: iqkv/foundation-python-project-layout:local
-    container_name: foundation-python-project-layout-dev
+    image: iqkv/standard-python-project-layout:local
+    container_name: standard-python-project-layout-dev
     # Optional: `cp .env.example .env` to override the defaults below.
     env_file:
       - path: .env

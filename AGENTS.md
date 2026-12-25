@@ -97,7 +97,7 @@ uv run ruff format --check .   # formatting
 uv run ruff check .            # lint
 uv run mypy                    # type-check
 uv run pytest                  # tests
-docker build -t foundation-python-project-layout:local .   # container build
+docker build -t standard-python-project-layout:local .   # container build
 ```
 
 Add project-specific commands (coverage, integration tests) to this list when the project defines them.

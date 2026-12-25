@@ -27,7 +27,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    name: str = "foundation-python-project-layout"
+    name: str = "standard-python-project-layout"
     version: str = __version__
     environment: Environment = "local"
     log_level: str = "INFO"

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "foundation-python-project-layout"
+name = "standard-python-project-layout"
 version = "0.1.0"
 description = "A minimal Python microservice starter template built with FastAPI."
 readme = "README.md"
@@ -27,11 +27,11 @@ dependencies = [
 ]
 
 [project.scripts]
-foundation-python-project-layout = "foundation_python_project_layout.__main__:main"
+standard-python-project-layout = "foundation_python_project_layout.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/IQKV/foundation-python-project-layout"
-Changelog = "https://github.com/IQKV/foundation-python-project-layout/blob/dev/CHANGELOG.md"
+Homepage = "https://github.com/IQKV/standard-python-project-layout"
+Changelog = "https://github.com/IQKV/standard-python-project-layout/blob/dev/CHANGELOG.md"
 
 [dependency-groups]
 dev = [

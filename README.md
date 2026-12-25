@@ -18,8 +18,8 @@ This template gives you a production-ready starting point:
 
 ## Template Usage
 
-1. Click **[Use this template](https://github.com/IQKV/foundation-python-project-layout/generate)** to create your repository
-2. Replace all `foundation-python-project-layout` / `foundation_python_project_layout` occurrences with your project name (see [`scaffolding.md`](scaffolding.md))
+1. Click **[Use this template](https://github.com/IQKV/standard-python-project-layout/generate)** to create your repository
+2. Replace all `standard-python-project-layout` / `foundation_python_project_layout` occurrences with your project name (see [`scaffolding.md`](scaffolding.md))
 3. Update `pyproject.toml` — `name`, `description`, `keywords`, and the `[project.scripts]` entry
 4. Rename the package under `src/` and update the imports
 5. Update this `README.md` — see `README.template.md` for the target structure
@@ -50,7 +50,7 @@ This template gives you a production-ready starting point:
 
 ```bash
 # Clone / use template
-git clone https://github.com/IQKV/foundation-python-project-layout.git my-service
+git clone https://github.com/IQKV/standard-python-project-layout.git my-service
 cd my-service
 
 # Install dependencies
@@ -74,7 +74,7 @@ uv run python -m foundation_python_project_layout
 
 | Variable          | Default                            | Description                      |
 | ----------------- | ---------------------------------- | -------------------------------- |
-| `APP_NAME`        | `foundation-python-project-layout` | Service name                     |
+| `APP_NAME`        | `standard-python-project-layout` | Service name                     |
 | `APP_VERSION`     | package version                    | Reported version                 |
 | `APP_ENVIRONMENT` | `local`                            | One of `local`/`sit`/`uat`/`prd` |
 | `APP_LOG_LEVEL`   | `INFO`                             | Root log level                   |
@@ -109,7 +109,7 @@ uv build
 
 ```bash
 # Build image
-docker build -t iqkv/foundation-python-project-layout:latest .
+docker build -t iqkv/standard-python-project-layout:latest .
 
 # Run full stack (service container)
 docker compose up --build
