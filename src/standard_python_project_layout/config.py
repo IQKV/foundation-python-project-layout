@@ -8,7 +8,7 @@ from typing import Literal
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-from foundation_python_project_layout import __version__
+from standard_python_project_layout import __version__
 
 Environment = Literal["local", "sit", "uat", "prd"]
 

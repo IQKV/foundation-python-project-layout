@@ -6,7 +6,7 @@ GitHub template for bootstrapping Python microservices on the iQ Key Value platf
 
 This template gives you a production-ready starting point:
 
-- **`src/` layout** — installable package (`foundation_python_project_layout`) with `pyproject.toml` and a committed `uv.lock`
+- **`src/` layout** — installable package (`standard_python_project_layout`) with `pyproject.toml` and a committed `uv.lock`
 - **FastAPI app factory** — `create_app()` with lifespan hooks; ASGI served by Uvicorn
 - **Typed configuration** — `pydantic-settings` with an `APP_` env prefix and `.env` support; `local`, `sit`, `uat`, `prd` environments
 - **Structured logging** — console format locally, single-line JSON in containers (`APP_LOG_JSON=true`)
@@ -19,7 +19,7 @@ This template gives you a production-ready starting point:
 ## Template Usage
 
 1. Click **[Use this template](https://github.com/IQKV/standard-python-project-layout/generate)** to create your repository
-2. Replace all `standard-python-project-layout` / `foundation_python_project_layout` occurrences with your project name (see [`scaffolding.md`](scaffolding.md))
+2. Replace all `standard-python-project-layout` / `standard_python_project_layout` occurrences with your project name (see [`scaffolding.md`](scaffolding.md))
 3. Update `pyproject.toml` — `name`, `description`, `keywords`, and the `[project.scripts]` entry
 4. Rename the package under `src/` and update the imports
 5. Update this `README.md` — see `README.template.md` for the target structure
@@ -64,7 +64,7 @@ cp .env.example .env
 # Edit .env — defaults work for local development
 
 # Run the service
-uv run python -m foundation_python_project_layout
+uv run python -m standard_python_project_layout
 # → API:      http://localhost:8080
 # → Swagger:  http://localhost:8080/docs
 # → Ping:     http://localhost:8080/api/v1/ping
@@ -88,10 +88,10 @@ uv run python -m foundation_python_project_layout
 
 ```bash
 # Run the service
-uv run python -m foundation_python_project_layout
+uv run python -m standard_python_project_layout
 
 # Dev server with autoreload
-uv run uvicorn foundation_python_project_layout.main:app --reload
+uv run uvicorn standard_python_project_layout.main:app --reload
 
 # Lint, format, type-check
 uv run ruff format --check .
@@ -128,10 +128,10 @@ docker compose up --build
 
 ```
 .
-├── src/foundation_python_project_layout/
+├── src/standard_python_project_layout/
 │   ├── api/            # Routers — one module per bounded context
 │   │   └── routes.py
-│   ├── __main__.py     # `python -m foundation_python_project_layout`
+│   ├── __main__.py     # `python -m standard_python_project_layout`
 │   ├── config.py       # Typed settings (pydantic-settings, APP_ prefix)
 │   ├── logging.py      # Console / JSON logging setup
 │   └── main.py         # FastAPI app factory + lifespan

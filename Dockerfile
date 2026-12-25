@@ -39,4 +39,4 @@ EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
     CMD python -c "import sys, urllib.request; sys.exit(urllib.request.urlopen('http://127.0.0.1:8080/health').status != 200)"
 
-CMD ["uvicorn", "foundation_python_project_layout.main:app", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["uvicorn", "standard_python_project_layout.main:app", "--host", "0.0.0.0", "--port", "8080"]

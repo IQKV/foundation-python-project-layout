@@ -8,10 +8,10 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-from foundation_python_project_layout import __version__
-from foundation_python_project_layout.api.routes import router
-from foundation_python_project_layout.config import Settings, get_settings
-from foundation_python_project_layout.logging import configure_logging
+from standard_python_project_layout import __version__
+from standard_python_project_layout.api.routes import router
+from standard_python_project_layout.config import Settings, get_settings
+from standard_python_project_layout.logging import configure_logging
 
 logger = logging.getLogger(__name__)
 

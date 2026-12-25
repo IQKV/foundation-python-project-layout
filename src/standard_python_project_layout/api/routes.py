@@ -2,15 +2,15 @@
 
 Probes (``/health``, ``/ready``) are what containers and orchestrators call.
 The ``/api/v1`` subtree is where domain endpoints belong — add a new module per
-bounded context and include its router in :func:`foundation_python_project_layout.main.create_app`.
+bounded context and include its router in :func:`standard_python_project_layout.main.create_app`.
 """
 
 from __future__ import annotations
 
 from fastapi import APIRouter
 
-from foundation_python_project_layout import __version__
-from foundation_python_project_layout.config import get_settings
+from standard_python_project_layout import __version__
+from standard_python_project_layout.config import get_settings
 
 router = APIRouter(tags=["health"])
 

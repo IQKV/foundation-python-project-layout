@@ -9,11 +9,11 @@ Every token that must be replaced when creating a new service from
 
 The example column uses a hypothetical **flight-alerts** service.
 
-| Token                              | Kind                      | Example replacement |
-| ---------------------------------- | ------------------------- | ------------------- |
-| `standard-python-project-layout`   | distribution / image name | `flight-alerts`     |
-| `foundation_python_project_layout` | import package name       | `flight_alerts`     |
-| `standard-python-project-layout`   | console script name       | `flight-alerts`     |
+| Token                            | Kind                      | Example replacement |
+| -------------------------------- | ------------------------- | ------------------- |
+| `standard-python-project-layout` | distribution / image name | `flight-alerts`     |
+| `standard_python_project_layout` | import package name       | `flight_alerts`     |
+| `standard-python-project-layout` | console script name       | `flight-alerts`     |
 
 ---
 
@@ -29,7 +29,7 @@ cd flight-alerts
 ### 2. Rename the package directory
 
 ```bash
-git mv src/foundation_python_project_layout src/flight_alerts
+git mv src/standard_python_project_layout src/flight_alerts
 ```
 
 ### 3. Global text replacement
@@ -37,7 +37,7 @@ git mv src/foundation_python_project_layout src/flight_alerts
 Apply these **in order** — the import package name first, then the slug:
 
 ```
-foundation_python_project_layout  →  flight_alerts
+standard_python_project_layout  →  flight_alerts
 standard-python-project-layout  →  flight-alerts
 ```
 
@@ -82,8 +82,8 @@ git rm scaffolding.md
 
 ## Checklist
 
-- [ ] Package directory renamed (`src/foundation_python_project_layout` → `src/flight_alerts`)
-- [ ] All `foundation_python_project_layout` / `standard-python-project-layout` occurrences replaced
+- [ ] Package directory renamed (`src/standard_python_project_layout` → `src/flight_alerts`)
+- [ ] All `standard_python_project_layout` / `standard-python-project-layout` occurrences replaced
 - [ ] `pyproject.toml` name, description, script, URLs, and wheel package updated
 - [ ] `Dockerfile`, `compose.yaml`, `.devcontainer` updated
 - [ ] `uv lock` regenerated

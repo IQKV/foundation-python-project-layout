@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from fastapi.testclient import TestClient
 
-from foundation_python_project_layout import __version__
+from standard_python_project_layout import __version__
 
 
 def test_health(client: TestClient) -> None:

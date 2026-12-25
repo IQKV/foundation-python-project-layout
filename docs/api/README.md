@@ -42,7 +42,7 @@ Smoke-test endpoint returning basic service identity.
 ### Adding an endpoint
 
 Create a router in a domain module and include it in
-`foundation_python_project_layout.main.create_app`:
+`standard_python_project_layout.main.create_app`:
 
 ```python
 from fastapi import APIRouter

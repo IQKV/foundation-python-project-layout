@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pytest import MonkeyPatch
 
-from foundation_python_project_layout.config import Settings
+from standard_python_project_layout.config import Settings
 
 
 def test_defaults() -> None:

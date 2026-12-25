@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import logging
 
-from foundation_python_project_layout.logging import JsonFormatter
+from standard_python_project_layout.logging import JsonFormatter
 
 
 def _record(**extra: object) -> logging.LogRecord:

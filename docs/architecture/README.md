@@ -21,7 +21,7 @@ touching the others.
 ### Layers
 
 - **`main.py`** — builds the FastAPI application, wires the lifespan and routers.
-  Exposes `app` for `uvicorn foundation_python_project_layout.main:app`.
+  Exposes `app` for `uvicorn standard_python_project_layout.main:app`.
 - **`api/`** — routers and Pydantic schemas. One module per bounded context,
   included from `create_app()`.
 - **`config.py`** — typed settings via `pydantic-settings`. All values come from
@@ -48,7 +48,7 @@ logger.info("Ticket checked", extra={"origin": "CAI", "destination": "JFK"})
 
 ### Extending
 
-1. Create `src/foundation_python_project_layout/<context>/` with the domain logic.
+1. Create `src/standard_python_project_layout/<context>/` with the domain logic.
 2. Add a router under `api/` (or in the context package) and include it in
    `create_app()`.
 3. Add tests under `tests/` mirroring the module path.

@@ -27,7 +27,7 @@ dependencies = [
 ]
 
 [project.scripts]
-standard-python-project-layout = "foundation_python_project_layout.__main__:main"
+standard-python-project-layout = "standard_python_project_layout.__main__:main"
 
 [project.urls]
 Homepage = "https://github.com/IQKV/standard-python-project-layout"
@@ -44,7 +44,7 @@ dev = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/foundation_python_project_layout"]
+packages = ["src/standard_python_project_layout"]
 
 [tool.ruff]
 line-length = 120
@@ -75,7 +75,7 @@ testpaths = ["tests"]
 
 [tool.coverage.run]
 branch = true
-source = ["foundation_python_project_layout"]
+source = ["standard_python_project_layout"]
 
 [tool.coverage.report]
 show_missing = true

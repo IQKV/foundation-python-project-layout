@@ -11,7 +11,7 @@ import logging
 import sys
 from datetime import UTC, datetime
 
-from foundation_python_project_layout.config import Settings
+from standard_python_project_layout.config import Settings
 
 # Attributes every LogRecord carries; excluded from the JSON payload so only
 # caller-supplied `extra=` fields are emitted alongside the core fields.
