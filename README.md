@@ -72,15 +72,15 @@ uv run python -m foundation_python_project_layout
 
 ## Environment Variables
 
-| Variable          | Default                            | Description                      |
-| ----------------- | ---------------------------------- | -------------------------------- |
+| Variable          | Default                          | Description                      |
+| ----------------- | -------------------------------- | -------------------------------- |
 | `APP_NAME`        | `standard-python-project-layout` | Service name                     |
-| `APP_VERSION`     | package version                    | Reported version                 |
-| `APP_ENVIRONMENT` | `local`                            | One of `local`/`sit`/`uat`/`prd` |
-| `APP_LOG_LEVEL`   | `INFO`                             | Root log level                   |
-| `APP_LOG_JSON`    | `false`                            | Emit single-line JSON logs       |
-| `APP_HOST`        | `0.0.0.0`                          | Bind host                        |
-| `APP_PORT`        | `8080`                             | Bind port                        |
+| `APP_VERSION`     | package version                  | Reported version                 |
+| `APP_ENVIRONMENT` | `local`                          | One of `local`/`sit`/`uat`/`prd` |
+| `APP_LOG_LEVEL`   | `INFO`                           | Root log level                   |
+| `APP_LOG_JSON`    | `false`                          | Emit single-line JSON logs       |
+| `APP_HOST`        | `0.0.0.0`                        | Bind host                        |
+| `APP_PORT`        | `8080`                           | Bind port                        |
 
 > Copy `.env.example` to `.env` and fill in values per environment.
 

@@ -11,9 +11,9 @@ The example column uses a hypothetical **flight-alerts** service.
 
 | Token                              | Kind                      | Example replacement |
 | ---------------------------------- | ------------------------- | ------------------- |
-| `standard-python-project-layout` | distribution / image name | `flight-alerts`     |
+| `standard-python-project-layout`   | distribution / image name | `flight-alerts`     |
 | `foundation_python_project_layout` | import package name       | `flight_alerts`     |
-| `standard-python-project-layout` | console script name       | `flight-alerts`     |
+| `standard-python-project-layout`   | console script name       | `flight-alerts`     |
 
 ---
 
